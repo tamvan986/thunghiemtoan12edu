@@ -1,0 +1,37 @@
+{
+  "title": "Đề kiểm tra nhanh Hàm số Toán 12",
+  "duration_minutes": 45,
+  "questions": {
+    "part1": [
+      {
+        "id": "p1_1",
+        "question": "Cho hàm số $y = x^3 - 3x + 2$. Điểm cực đại của đồ thị hàm số là:",
+        "options": ["$(-1; 4)$", "$(1; 0)$", "$(0; 2)$", "$(-1; 0)$"],
+        "answer": "A",
+        "explanation": "Ta có $y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Tại $x = -1$ thì $y = 4$ là giá trị cực đại."
+      }
+    ],
+    "part2": [
+      {
+        "id": "p2_1",
+        "question": "Cho hàm số $f(x) = \\frac{2x - 1}{x + 1}$. Xét tính đúng sai của các mệnh đề sau:",
+        "statements": [
+          "Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.",
+          "Đạo hàm của hàm số là $f'(x) = \\frac{3}{(x + 1)^2}$.",
+          "Hàm số nghịch biến trên từng khoảng xác định.",
+          "Đồ thị hàm số có tiệm cận ngang là đường thẳng $y = 2$."
+        ],
+        "answers": [true, true, false, true],
+        "explanation": "Vì $f'(x) = \\frac{3}{(x+1)^2} > 0$ nên hàm số đồng biến trên từng khoảng xác định, do đó ý c sai."
+      }
+    ],
+    "part3": [
+      {
+        "id": "p3_1",
+        "question": "Tính giá trị tích phân $I = \\int_0^2 (3x^2 + 1)\\,dx$.",
+        "answer": "10",
+        "explanation": "$I = (x^3 + x)\\Big|_0^2 = (8 + 2) - 0 = 10$."
+      }
+    ]
+  }
+}
